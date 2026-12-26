@@ -9,7 +9,7 @@ resolution: workspace
 
 dependencies:
   args: ^2.5.0
-  http: ^1.2.0
+  http: ^1.7.0
   trakta_core:
     path: ../packages/trakta_core
 
